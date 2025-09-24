@@ -1,0 +1,112 @@
+/* Container */
+.quiz-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+.quiz-container h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+/* Question Card */
+.question-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.question-card h2 {
+  font-size: 1.3rem;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  background: #f9fafb;
+}
+
+.option-label:hover {
+  border-color: #2563eb;
+  background: #e0f2fe;
+}
+
+/* Highlight selected option */
+.option-label input[type='radio'] {
+  margin-right: 10px;
+}
+
+.option-label input[type='radio']:checked + span,
+.option-label input[type='radio']:checked {
+  border-color: #2563eb;
+  background: #bfdbfe;
+}
+
+/* Navigation buttons */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.navigation button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+}
+
+.navigation button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.navigation button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+/* Progress text */
+.progress {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .quiz-container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .navigation button {
+    padding: 8px 15px;
+  }
+}
